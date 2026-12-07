@@ -1,0 +1,6 @@
+$ git branch -avv
+  bug-fix-typo                12fc356 [origin/bug-fix-typo] Fix typo
+* main                        e3dd84f [origin/main] Add pull request and merge branch records
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo 12fc356 Fix typo
+  remotes/origin/main         e3dd84f Add pull request and merge branch records
